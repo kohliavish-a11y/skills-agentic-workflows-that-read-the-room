@@ -14,6 +14,7 @@ network:
   allowed:
     - github.blog
     - github.com
+    - awesome-copilot.github.com
 tools:
   edit: true
   web-fetch:
@@ -26,9 +27,14 @@ safe-outputs:
 
 # Update GitHub Info
 
-Read `notes/mona-notes.md` and `site/content/github-info.md` first. Use Mona's notes as the editorial requirements: keep summaries short and practical, help developers learn GitHub faster, and cite the source for every update drawn from the Blog or Changelog.
+Read `notes/mona-notes.md` and `site/content/github-info.md` first. Use Mona's notes as the editorial requirements: keep summaries short and practical, help developers learn GitHub faster, and cite the source for every update.
 
-Fetch both https://github.blog/latest/ and https://github.blog/changelog/. Select only recent, verifiable developments that are useful to developers and fit the page's existing themes. Do not invent details or treat an announcement as generally available unless its source says so.
+Fetch these sources:
+- https://github.blog/latest/
+- https://github.blog/changelog/
+- https://awesome-copilot.github.com/workflows/
+
+Select only recent, verifiable developments and useful workflow examples that help developers and fit the page's existing themes. Cite each addition with a direct link to its source. Do not invent details or treat an announcement as generally available unless its source says so.
 
 Update `site/content/github-info.md` in place, preserving its structure and editorial angle. Add concise summaries with direct source links. Keep changes limited to that file.
 
