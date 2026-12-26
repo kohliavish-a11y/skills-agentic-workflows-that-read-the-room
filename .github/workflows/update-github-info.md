@@ -9,7 +9,6 @@ permissions:
   contents: read
 engine:
   id: copilot
-  copilot-sdk: true
 network:
   allowed:
     - github.blog
